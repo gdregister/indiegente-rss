@@ -2,6 +2,15 @@
  "image": "https://cdn-images.rtp.pt/EPG/radio/imagens/1073_13610_55092.png",
  "episodes": [
   {
+   "id": "971194",
+   "url": "https://www.rtp.pt/play/p257/e971194/indiegente",
+   "pubdate": "2026-12-01T23:00:00+00:00",
+   "description": "inclui entre outros Knives, Snayx, Crisis Actor, Inex, World News...",
+   "duration_s": 3536,
+   "mp3": "https://cdn-ondemand.rtp.pt/nas2.share/wavrss/at3/2611/PGM2600402022701_612332-1073-2611301704.mp3",
+   "length": 56583168
+  },
+  {
    "id": "971189",
    "url": "https://www.rtp.pt/play/p257/e971189/indiegente",
    "pubdate": "2026-11-30T23:00:00+00:00",
