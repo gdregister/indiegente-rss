@@ -2,6 +2,15 @@
  "image": "https://cdn-images.rtp.pt/EPG/radio/imagens/1073_13610_55092.png",
  "episodes": [
   {
+   "id": "971490",
+   "url": "https://www.rtp.pt/play/p257/e971490/indiegente",
+   "pubdate": "2026-12-02T23:00:00+00:00",
+   "description": "inclui entre outros - Heartworms, Interpol, Van Goose, N8NOFACE, Chalk....",
+   "duration_s": 3538,
+   "mp3": "https://cdn-ondemand.rtp.pt/nas2.share/wavrss/at3/2612/PGM2600402022801_612448-1073-2612020954.mp3",
+   "length": 56620032
+  },
+  {
    "id": "971194",
    "url": "https://www.rtp.pt/play/p257/e971194/indiegente",
    "pubdate": "2026-12-01T23:00:00+00:00",
