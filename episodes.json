@@ -2,6 +2,15 @@
  "image": "https://cdn-images.rtp.pt/EPG/radio/imagens/1073_13610_55092.png",
  "episodes": [
   {
+   "id": "971511",
+   "url": "https://www.rtp.pt/play/p257/e971511/indiegente",
+   "pubdate": "2026-12-04T21:00:00+00:00",
+   "description": "inclui entre outros Pulp, Dandy Warhols, Ween, Pixies, Raconteurs, Tindersticks, Nick Cave, Arctic Monkeys, Black Keys, Von Bondies....",
+   "duration_s": 7017,
+   "mp3": "https://cdn-ondemand.rtp.pt/nas2.share/wavrss/at3/2612/PGM2600402023003_612470-1073-2612021103.mp3",
+   "length": 112275840
+  },
+  {
    "id": "971489",
    "url": "https://www.rtp.pt/play/p257/e971489/indiegente",
    "pubdate": "2026-12-03T23:00:00+00:00",
