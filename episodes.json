@@ -2,6 +2,15 @@
  "image": "https://cdn-images.rtp.pt/EPG/radio/imagens/1073_13610_55092.png",
  "episodes": [
   {
+   "id": "972853",
+   "url": "https://www.rtp.pt/play/p257/e972853/indiegente",
+   "pubdate": "2026-12-07T23:00:00+00:00",
+   "description": "Para escutar Morphine, dEUS, Tricky, Atlas Sound, Anna Von Hauswolf.....",
+   "duration_s": 3586,
+   "mp3": "https://cdn-ondemand.rtp.pt/nas2.share/wavrss/at3/2612/PGM2600402023101_613242-1073-2612072013.mp3",
+   "length": 57391104
+  },
+  {
    "id": "971511",
    "url": "https://www.rtp.pt/play/p257/e971511/indiegente",
    "pubdate": "2026-12-04T21:00:00+00:00",
