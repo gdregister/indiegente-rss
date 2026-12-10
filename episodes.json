@@ -2,6 +2,15 @@
  "image": "https://cdn-images.rtp.pt/EPG/radio/imagens/1073_13610_55092.png",
  "episodes": [
   {
+   "id": "973202",
+   "url": "https://www.rtp.pt/play/p257/e973202/indiegente",
+   "pubdate": "2026-12-09T23:00:00+00:00",
+   "description": "Inclui entre outros Puçanga, Anna Von Hauswolf, Fat Dog, Lip Critic, L'Rain....",
+   "duration_s": 3446,
+   "mp3": "https://cdn-ondemand.rtp.pt/nas2.share/wavrss/at3/2612/PGM2600402023301_613413-1073-2612091314.mp3",
+   "length": 55138176
+  },
+  {
    "id": "972855",
    "url": "https://www.rtp.pt/play/p257/e972855/indiegente",
    "pubdate": "2026-12-08T23:00:00+00:00",
