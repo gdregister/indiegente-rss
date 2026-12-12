@@ -2,6 +2,15 @@
  "image": "https://cdn-images.rtp.pt/EPG/radio/imagens/1073_13610_55092.png",
  "episodes": [
   {
+   "id": "973498",
+   "url": "https://www.rtp.pt/play/p257/e973498/indiegente",
+   "pubdate": "2026-12-11T21:00:00+00:00",
+   "description": "Inclui entre outros - The XX, Cocteau Twins, The Smiths, The Cure, Dinossaur Jr.",
+   "duration_s": 7143,
+   "mp3": "https://cdn-ondemand.rtp.pt/nas2.share/wavrss/at3/2612/PGM2600402023501_613624-1073-2612101834.mp3",
+   "length": 114298368
+  },
+  {
    "id": "973201",
    "url": "https://www.rtp.pt/play/p257/e973201/indiegente",
    "pubdate": "2026-12-10T23:00:00+00:00",
