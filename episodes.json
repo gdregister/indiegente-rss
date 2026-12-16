@@ -2,6 +2,15 @@
  "image": "https://cdn-images.rtp.pt/EPG/radio/imagens/1073_13610_55092.png",
  "episodes": [
   {
+   "id": "974168",
+   "url": "https://www.rtp.pt/play/p257/e974168/indiegente",
+   "pubdate": "2026-12-15T23:00:00+00:00",
+   "description": "Para ouvir Smile, PISS, Gold Mother, Flaming Lips e Smush.",
+   "duration_s": 3445,
+   "mp3": "https://cdn-ondemand.rtp.pt/nas2.share/wavrss/at3/2612/PGM2600402023701_613986-1073-2612141339.mp3",
+   "length": 55133952
+  },
+  {
    "id": "974169",
    "url": "https://www.rtp.pt/play/p257/e974169/indiegente",
    "pubdate": "2026-12-14T23:00:00+00:00",
