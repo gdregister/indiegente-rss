@@ -6,7 +6,7 @@
     <atom:link href="https://gdregister.github.io/indiegente-rss/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Nuno Calado apresenta o som mais alternativo e atual da rádio. Na Antena 3, de segunda a quinta-feira, entre as 23h e as 24h, e edição Gold à sexta-feira, entre as 21h e as 23h. (Feed não oficial gerado a partir do RTP Play.)</description>
     <language>pt</language>
-    <lastBuildDate>Wed, 16 Dec 2026 19:25:35 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:46:21 +0000</lastBuildDate>
     <itunes:author>Nuno Calado - Antena 3</itunes:author>
     <itunes:summary>Nuno Calado apresenta o som mais alternativo e atual da rádio. Na Antena 3, de segunda a quinta-feira, entre as 23h e as 24h, e edição Gold à sexta-feira, entre as 21h e as 23h. (Feed não oficial gerado a partir do RTP Play.)</itunes:summary>
     <itunes:owner><itunes:name>Nuno Calado - Antena 3</itunes:name><itunes:email>gdregister@users.noreply.github.com</itunes:email></itunes:owner>
@@ -15,6 +15,20 @@
     <itunes:category text="Music"/>
     <itunes:image href="https://gdregister.github.io/indiegente-rss/cover.jpg"/>
     <image><url>https://gdregister.github.io/indiegente-rss/cover.jpg</url><title>Indiegente</title><link>https://www.rtp.pt/play/p257/indiegente</link></image>
+    <item>
+      <title>Indiegente - 16/12/2026 · Uma one-man-band de psicadelia assente em guitarra, loops e efeitos. Projeto de </title>
+      <itunes:title>Indiegente - 16/12/2026 · Uma one-man-band de psicadelia assente em guitarra, loops e efeitos. Projeto de </itunes:title>
+      <description>Uma one-man-band de psicadelia assente em guitarra, loops e efeitos. Projeto de Pedro Pestana (10 000 Russos, Dreamweapon, Talea Jacta).</description>
+      <content:encoded><![CDATA[<p>Uma one-man-band de psicadelia assente em guitarra, loops e efeitos. Projeto de Pedro Pestana (10 000 Russos, Dreamweapon, Talea Jacta).</p>]]></content:encoded>
+      <itunes:author>Nuno Calado - Antena 3</itunes:author>
+      <itunes:image href="https://gdregister.github.io/indiegente-rss/cover.jpg"/>
+      <link>https://www.rtp.pt/play/p257/e974176/indiegente</link>
+      <guid isPermaLink="false">rtp-play-e974176</guid>
+      <pubDate>Wed, 16 Dec 2026 23:00:00 +0000</pubDate>
+      <enclosure url="https://cdn-ondemand.rtp.pt/nas2.share/wavrss/at3/2612/PGM2600402023801_613993-1073-2612141400.mp3" length="57809280" type="audio/mpeg"/>
+      <itunes:duration>3613</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Indiegente - 15/12/2026 · Para ouvir Smile, PISS, Gold Mother, Flaming Lips e Smush</title>
       <itunes:title>Indiegente - 15/12/2026 · Para ouvir Smile, PISS, Gold Mother, Flaming Lips e Smush</itunes:title>
