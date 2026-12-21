@@ -2,6 +2,15 @@
  "image": "https://cdn-images.rtp.pt/EPG/radio/imagens/1073_13610_55092.png",
  "episodes": [
   {
+   "id": "975837",
+   "url": "https://www.rtp.pt/play/p257/e975837/indiegente",
+   "pubdate": "2026-12-21T23:00:00+00:00",
+   "description": "Destaque para Awning, KEO, Dinosaur Jr., Station Model Violence e Mary in the Junkyard.",
+   "duration_s": 3580,
+   "mp3": "https://cdn-ondemand.rtp.pt/nas2.share/wavrss/at3/2612/PGM2600402024101_614959-1073-2612211517.mp3",
+   "length": 57295872
+  },
+  {
    "id": "975093",
    "url": "https://www.rtp.pt/play/p257/e975093/indiegente",
    "pubdate": "2026-12-18T21:00:00+00:00",
