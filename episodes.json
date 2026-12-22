@@ -2,6 +2,15 @@
  "image": "https://cdn-images.rtp.pt/EPG/radio/imagens/1073_13610_55092.png",
  "episodes": [
   {
+   "id": "975838",
+   "url": "https://www.rtp.pt/play/p257/e975838/indiegente",
+   "pubdate": "2026-12-22T23:00:00+00:00",
+   "description": "Com Tindersticks, Able Baker, Chelsea Wolfe, Tio Rex e Queens of the Stone Age.",
+   "duration_s": 3580,
+   "mp3": "https://cdn-ondemand.rtp.pt/nas2.share/wavrss/at3/2612/PGM2600402024201_614958-1073-2612211517.mp3",
+   "length": 57288960
+  },
+  {
    "id": "975837",
    "url": "https://www.rtp.pt/play/p257/e975837/indiegente",
    "pubdate": "2026-12-21T23:00:00+00:00",
