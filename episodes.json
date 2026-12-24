@@ -2,6 +2,15 @@
  "image": "https://cdn-images.rtp.pt/EPG/radio/imagens/1073_13610_55092.png",
  "episodes": [
   {
+   "id": "975839",
+   "url": "https://www.rtp.pt/play/p257/e975839/indiegente",
+   "pubdate": "2026-12-23T23:00:00+00:00",
+   "description": "Dezembro ao som de Floats, Skinner Brothers, Fat Dog, Death From Above 1979 e Dating.",
+   "duration_s": 3541,
+   "mp3": "https://cdn-ondemand.rtp.pt/nas2.share/wavrss/at3/2612/PGM2600402024301_614957-1073-2612211517.mp3",
+   "length": 56671104
+  },
+  {
    "id": "975838",
    "url": "https://www.rtp.pt/play/p257/e975838/indiegente",
    "pubdate": "2026-12-22T23:00:00+00:00",
