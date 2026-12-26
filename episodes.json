@@ -2,6 +2,15 @@
  "image": "https://cdn-images.rtp.pt/EPG/radio/imagens/1073_13610_55092.png",
  "episodes": [
   {
+   "id": "975832",
+   "url": "https://www.rtp.pt/play/p257/e975832/indiegente",
+   "pubdate": "2026-12-25T21:00:00+00:00",
+   "description": "Nuno Calado põe na playlist de Natal The War on Drugs, Arctic Monkeys, Tame Impala, M83, MGMT e Joy Division.",
+   "duration_s": 7151,
+   "mp3": "https://cdn-ondemand.rtp.pt/nas2.share/wavrss/at3/2612/PGM2600402024501_614951-1073-2612211447.mp3",
+   "length": 114428928
+  },
+  {
    "id": "975844",
    "url": "https://www.rtp.pt/play/p257/e975844/indiegente",
    "pubdate": "2026-12-24T23:00:00+00:00",
