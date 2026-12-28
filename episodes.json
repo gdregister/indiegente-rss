@@ -2,6 +2,15 @@
  "image": "https://cdn-images.rtp.pt/EPG/radio/imagens/1073_13610_55092.png",
  "episodes": [
   {
+   "id": "977197",
+   "url": "https://www.rtp.pt/play/p257/e977197/indiegente",
+   "pubdate": "2026-12-28T23:00:00+00:00",
+   "description": "Última segunda-feira do ano com Kid Kapichi, Hammok, Chat Pile, Station Model Violence, Gallows.",
+   "duration_s": 3493,
+   "mp3": "https://cdn-ondemand.rtp.pt/nas2.share/wavrss/at3/2612/PGM2600402024601_615661-1073-2612281631.mp3",
+   "length": 55893888
+  },
+  {
    "id": "975832",
    "url": "https://www.rtp.pt/play/p257/e975832/indiegente",
    "pubdate": "2026-12-25T21:00:00+00:00",
