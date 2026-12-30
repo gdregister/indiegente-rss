@@ -2,6 +2,15 @@
  "image": "https://cdn-images.rtp.pt/EPG/radio/imagens/1073_13610_55092.png",
  "episodes": [
   {
+   "id": "977474",
+   "url": "https://www.rtp.pt/play/p257/e977474/indiegente",
+   "pubdate": "2026-12-30T23:00:00+00:00",
+   "description": "O último do ano ao som de Kim Gordon, N8NOFACE, Genesis Owuso, Mandy Indiana, YHWN Nailgun.",
+   "duration_s": 3453,
+   "mp3": "https://cdn-ondemand.rtp.pt/nas2.share/wavrss/at3/2612/PGM2600402024801_615826-1073-2612291904.mp3",
+   "length": 55255296
+  },
+  {
    "id": "977473",
    "url": "https://www.rtp.pt/play/p257/e977473/indiegente",
    "pubdate": "2026-12-29T23:00:00+00:00",
