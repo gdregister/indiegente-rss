@@ -6,7 +6,7 @@
     <atom:link href="https://gdregister.github.io/indiegente-rss/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Nuno Calado apresenta o som mais alternativo e atual da rádio. Na Antena 3, de segunda a quinta-feira, entre as 23h e as 24h, e edição Gold à sexta-feira, entre as 21h e as 23h. (Feed não oficial gerado a partir do RTP Play.)</description>
     <language>pt</language>
-    <lastBuildDate>Fri, 01 Jan 2027 19:46:43 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 01:57:36 +0000</lastBuildDate>
     <itunes:author>Nuno Calado - Antena 3</itunes:author>
     <itunes:summary>Nuno Calado apresenta o som mais alternativo e atual da rádio. Na Antena 3, de segunda a quinta-feira, entre as 23h e as 24h, e edição Gold à sexta-feira, entre as 21h e as 23h. (Feed não oficial gerado a partir do RTP Play.)</itunes:summary>
     <itunes:owner><itunes:name>Nuno Calado - Antena 3</itunes:name><itunes:email>gdregister@users.noreply.github.com</itunes:email></itunes:owner>
@@ -15,6 +15,20 @@
     <itunes:category text="Music"/>
     <itunes:image href="https://gdregister.github.io/indiegente-rss/cover.jpg"/>
     <image><url>https://gdregister.github.io/indiegente-rss/cover.jpg</url><title>Indiegente</title><link>https://www.rtp.pt/play/p257/indiegente</link></image>
+    <item>
+      <title>Indiegente - 01/01/2027 · Primeira sessão do ano com U2, Strokes, Black Keys, Bloc Party, Interpol</title>
+      <itunes:title>Indiegente - 01/01/2027 · Primeira sessão do ano com U2, Strokes, Black Keys, Bloc Party, Interpol</itunes:title>
+      <description>Primeira sessão do ano com U2, Strokes, Black Keys, Bloc Party, Interpol.</description>
+      <content:encoded><![CDATA[<p>Primeira sessão do ano com U2, Strokes, Black Keys, Bloc Party, Interpol.</p>]]></content:encoded>
+      <itunes:author>Nuno Calado - Antena 3</itunes:author>
+      <itunes:image href="https://gdregister.github.io/indiegente-rss/cover.jpg"/>
+      <link>https://www.rtp.pt/play/p257/e977641/indiegente</link>
+      <guid isPermaLink="false">rtp-play-e977641</guid>
+      <pubDate>Fri, 01 Jan 2027 21:00:00 +0000</pubDate>
+      <enclosure url="https://cdn-ondemand.rtp.pt/nas2.share/wavrss/at3/2612/PGM2700406200101_615919-1073-2612301402.mp3" length="114900096" type="audio/mpeg"/>
+      <itunes:duration>7181</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Indiegente - 30/12/2026 · O último do ano ao som de Kim Gordon, N8NOFACE, Genesis Owuso, Mandy Indiana, YH</title>
       <itunes:title>Indiegente - 30/12/2026 · O último do ano ao som de Kim Gordon, N8NOFACE, Genesis Owuso, Mandy Indiana, YH</itunes:title>
